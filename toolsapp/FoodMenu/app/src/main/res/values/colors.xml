@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="back_tab">#ece3b8</color>
+    <color name="action_bar">#7bba07</color>
+    <color name="red_button">#d71307</color>
+    <color name="resent_password">#79aa1d</color>
+    <color name="hint_text">#c3c3c3</color>
+    <color name="stroke_color">#e0e0e0</color>
+    <color name="back_layout">#f0f0f0</color>
+    <color name="border_rectangle_color">#c4c4c4</color>
+    <color name="back_order">#f8f8f8</color>
+
+</resources>

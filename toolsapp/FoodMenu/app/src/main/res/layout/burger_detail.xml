@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    >
+
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentTop="true"
+        android:layout_centerHorizontal="true"
+
+        android:layout_above="@+id/centerlayout"
+        android:id="@+id/relativeLayout">
+        <com.android.volley.toolbox.NetworkImageView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scaleType="fitXY"
+
+            android:id="@+id/idImageBackDetail"
+            />
+
+        <ImageView
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:layout_margin="10dp"
+            android:id="@+id/imageView4"
+            android:background="@drawable/favorite"
+            android:layout_alignParentTop="true"
+            android:layout_alignParentRight="true"
+            android:layout_alignParentEnd="true" />
+    </RelativeLayout>
+
+    <RelativeLayout
+        android:id="@+id/centerlayout"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:background="@color/action_bar"
+        android:layout_centerInParent="true"
+        android:layout_centerHorizontal="true"
+        android:padding="10dp"
+        >
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="fill_parent"
+            android:text="BURGER AND FRIES"
+            android:id="@+id/textView4"
+            android:textColor="#fff"
+            android:textSize="20sp"
+            android:gravity="center"
+            />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="fill_parent"
+            android:text="$ 2.71"
+            android:textColor="#fff"
+            android:textSize="20sp"
+            android:gravity="center"
+            android:id="@+id/textView5"
+            android:layout_alignParentRight="true"
+            />
+    </RelativeLayout>
+    <RelativeLayout
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent"
+        android:layout_below="@+id/centerlayout"
+        android:padding="10dp"
+        >
+        <Button
+            android:layout_width="fill_parent"
+            android:layout_height="40dp"
+            android:layout_marginLeft="10dp"
+            android:text="ADD TO CART"
+            android:textColor="#fff"
+            android:background="@color/red_button"
+            android:id="@+id/idbtnaddtocart"
+            android:layout_alignParentBottom="true"
+            android:layout_centerHorizontal="true"
+            />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textAppearance="?android:attr/textAppearanceMedium"
+            android:text="Detail"
+            android:layout_alignLeft="@+id/idbtnaddtocart"
+            android:id="@+id/textView6"
+            />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textAppearance="?android:attr/textAppearanceSmall"
+            android:text="Docket (apna apna) ! Seasons Foods Pvt. Ltd., accepted in 2006 is a new jeopardize of Companies in the emerging marketplace of meat in Pakistan.
+            For More Details:
+            Email: info@menu.com.pk"
+            android:id="@+id/textView7"
+            android:layout_below="@+id/textView6"
+            android:layout_alignLeft="@+id/idbtnaddtocart"
+            android:layout_alignStart="@+id/idbtnaddtocart"
+            />
+        <View
+            android:background="#c8c8c8"
+            android:layout_above="@+id/idbtnaddtocart"
+            android:layout_margin="10dp"
+            android:layout_height="1dp"
+            android:layout_width="fill_parent"
+            />
+
+
+    </RelativeLayout>
+</RelativeLayout>

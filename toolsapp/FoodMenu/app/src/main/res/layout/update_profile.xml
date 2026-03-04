@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    >
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:padding="10dp"
+        android:background="@color/resent_password"
+        android:layout_gravity="center_horizontal"
+        android:gravity="center_vertical"
+        >
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/update_your_profile"
+            android:textColor="#fff"
+
+            />
+    </LinearLayout>
+    <LinearLayout
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent"
+        android:orientation="vertical"
+        android:padding="15dp"
+        android:background="@color/back_layout"
+        >
+        <EditText
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:id="@+id/idEtName"
+            android:background="@drawable/border_edittext"
+            android:textColorHint="@color/hint_text"
+            android:hint="Name"
+            android:layout_gravity="center_horizontal"
+            />
+        <EditText
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:id="@+id/idEtPhone"
+            android:layout_marginTop="15dp"
+            android:background="@drawable/border_edittext"
+            android:hint="Phone Number"
+            android:textColorHint="@color/hint_text"
+            android:layout_gravity="center_horizontal"
+            />
+        <EditText
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:id="@+id/idEtAddress"
+            android:layout_marginTop="15dp"
+            android:background="@drawable/border_edittext"
+            android:hint="Address"
+            android:textColorHint="@color/hint_text"
+            android:layout_gravity="center_horizontal"
+            />
+
+        <Button
+            android:layout_width="fill_parent"
+            android:layout_height="50dp"
+            android:text="UPDATE"
+            android:textSize="20sp"
+            android:textColor="#fff"
+            android:layout_marginTop="15dp"
+            android:background="@color/action_bar"
+            android:id="@+id/idbtnUpdate"
+            android:layout_gravity="center_horizontal" />
+
+        <Button
+            android:layout_width="fill_parent"
+            android:layout_height="50dp"
+            android:text="CANCEL"
+            android:textSize="20sp"
+            android:textColor="#fff"
+            android:layout_marginTop="15dp"
+            android:background="@color/red_button"
+            android:id="@+id/idbtnCancel"
+            android:layout_gravity="center_horizontal" />
+    </LinearLayout>
+</LinearLayout>

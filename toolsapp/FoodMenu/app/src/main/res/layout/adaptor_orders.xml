@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="fill_parent"
+    android:layout_height="match_parent"
+    android:orientation="horizontal"
+    android:padding="15dp"
+    >
+
+    <LinearLayout
+        android:layout_width="70dp"
+        android:layout_height="70dp"
+        android:padding="5dp"
+        android:background="@drawable/border_rectangle"
+        >
+
+
+        <com.android.volley.toolbox.NetworkImageView
+            android:id="@+id/idImageOrder"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+
+            />
+    </LinearLayout>
+
+    <RelativeLayout
+        android:layout_width="fill_parent"
+        android:layout_height="70dp"
+        android:orientation="vertical"
+        android:paddingLeft="10dp"
+        >
+
+        <TextView
+            android:id="@+id/idOrderName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Beef Burger"
+            android:textAppearance="?android:attr/textAppearanceMedium"
+            android:padding="2dp"
+            />
+        <TextView
+            android:id="@+id/idOrderPrice"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="$0.00"
+            android:layout_alignParentRight="true"
+            android:layout_alignParentEnd="true"
+            android:layout_alignParentBottom="true"
+            />
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="30dp"
+            android:paddingRight="10dp"
+            android:background="@drawable/border_rectangle"
+            android:id="@+id/linear_number"
+            android:layout_alignParentBottom="true"
+            >
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="fill_parent"
+                android:text="Quantity:"
+                android:layout_marginLeft="10dp"
+                android:gravity="center"
+                />
+            <TextView
+                android:layout_width="wrap_content"
+                android:gravity="left|center"
+                android:layout_height="fill_parent"
+                android:text="1"
+                android:layout_marginLeft="3dp"
+                android:id="@+id/idtvQuantity"
+                />
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:id="@+id/idTvDate"
+            android:layout_alignParentTop="true"
+            android:layout_alignRight="@+id/idOrderPrice"
+            android:layout_alignEnd="@+id/idOrderPrice" />
+    </RelativeLayout>
+</LinearLayout>
